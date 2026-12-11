@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana;
+    
+}
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+body{
+    width: 100%;
+    overflow: hidden;
+    color: whitesmoke;
+    color: black;
+}
+nav{
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+.logo-div{
+    font-size: 2em;
+    font-weight: bolder;
+}
+.menu-label{
+    display: none ;
+}
+nav ul{
+    
+    
+    display: flex;
+    gap:20px;
+    list-style: none;
+     text-transform: uppercase;
+}
+nav ul li a{
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: 600;
+    color: black;
+}
+.btn{
+    padding: 10px 20px;
+    color: white;
+    background-color: rgb(51, 131, 163);
+    border: none;
+    border-radius: 25px;
+}
+
+/* HEro div style start */
+.hero{
+    padding: 20px;
+}
+.hero-div{
+   
+    background-image: url('Images/background6.jpg');
+    background-size: 100% 100%;
+    padding: 10px 50px;
+    display: flex;
+    align-items: center;
+    gap:100px;
+    border-radius: 50px;
+}
+.hero-text p{
+    font-weight: bold;
+}
+.hero-text h1{
+    font-size: 4em;
+    padding-bottom: 20px;
+    
+}
+.hero-text #button1{
+    background-color: rgb(51, 131, 163);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 1.3em;
+    padding: 15px 30px;
+}
+#btnplay{
+    background-color: white;
+    height: 50px;
+    width: 50px;
+    border: none;
+    border-radius: 50%;
+    color: rgb(51, 131, 163);
+}
+.hero-img{
+    flex: 1;
+    padding: 20px;
+}
+.hero-img img{
+    height: 100%;
+    width: 100%;
+}
+.hero-text h1,.hero-text p,.hero-text button{
+    transform: translateY(100px);
+    animation-name: textUp;
+    animation-delay: 1s;
+    animation-duration: 1s;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+}
+.hero-img img{
+    opacity: 0;
+    transform: translateX(400px);
+     animation-name: imgMove;
+    animation-delay: 1s;
+    animation-duration: 1s;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+}
+
+@keyframes textUp {
+    0%{
+        transform: translateY(100px);
+    }
+    100%{
+        transform: translate(0px);
+    }
+}
+@keyframes imgMove {
+    0%{
+        opacity: 0;
+        transform: translateX(400px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
+
+
+/* Destination css start */
+.destination{
+    padding: 100px;
+}
+.head2{
+    font-size: 2.5em;
+}
+.para{
+    color: rgb(100, 98, 98);
+}
+.dest-row{
+    padding: 50px 0px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:30px
+}
+.dest-col{
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.head3{
+    font-size: 1.5em;
+}
+.dest-img img{
+    height: 250px;
+    width: 100%;
+     border-radius: 20px;
+     box-shadow: 3px 3px 5px 2px gray;
+}
