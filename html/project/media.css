@@ -48,6 +48,36 @@
     }
     .dest-row{
         grid-template-columns: 1fr;
+        gap:30px;
     }
+     .book-row{
+         padding-top: 20px;
+    }
+    .booking{
+         padding: 50px 20px;
+    }
+    .book-row{
+       
+        grid-template-columns: 1fr;
+    }
+    .book-col{
+         padding-top: 50px;
+    }
+    .book-col:hover .blue{
+        position:  static;
+            padding-top: 50px;
+            opacity: 1;
+            z-index: 1;
+            top:0px;
+            visibility: visible;
+            transform: translateY(0px);
+}
+.showcase{
+    padding: 50px 20px;
+    grid-template-areas: 'side'
+            'main';
+    gap:30px;
+    
+}
    
 }
