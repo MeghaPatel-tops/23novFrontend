@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <div class="box">
+        <p id="para1"></p>
+     </div>
+    <script>
+        
+        function test(){
+            let msg="task done";//local varible
+           // console.log(name);
+            
+            
+        }
+       
+        test()
+        //function with parameter
+        function mul(x,y){
+            let m= x*y;
+            console.log("multiplication=",m);
+            
+        }
+        mul(12,34);
+
+        //function returning value
+        function Square(num){
+             return num*num;
+        }
+
+        let s= Square(12);
+        console.log(s);
+
+        //function with default value
+        function add(a,b,c=0){
+            let sum = a+b+c;
+            console.log('addition =',sum);
+            
+        }
+        add(12,34);
+        add(1,2,3);
+
+        //function as expression
+        let printHi = function(){
+            console.log("Welcome message");
+            
+        }
+        //console.log(printHi);
+        printHi()
+
+        //callback function
+        let name="";
+        function getUserName(cb){
+            setTimeout(()=>{
+                name=prompt("enter name")
+                cb(name)
+            },2000)
+
+        }
+        function printMsg(name){
+            document.getElementById('para1').innerText=`Welcome:${name}`
+        }
+
+        getUserName(printMsg);
+
+        let multi = (a,b)=>a*b;
+        console.log(multi(3,4));
+        
+      
+        
+            
+
+
+    </script>
+</body>
+</html>

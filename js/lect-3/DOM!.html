@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Welcome to app</h1>
+    <p id="para1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime eos nam, facilis voluptates iure reprehenderit, adipisci reiciendis commodi dicta nulla autem ab mollitia minus odit pariatur quam inventore aperiam praesentium.</p>
+    <button onclick="demo()">click</button>
+
+    <ul>
+        <li class="list-item">ListItem-1</li>
+        <li class="list-item">ListItem-2</li>
+        <li class="list-item">ListItem-3</li>
+        <li class="list-item">ListItem-4</li>
+        <li class="list-item">ListItem-5</li>
+    </ul>
+
+
+    <script>
+        function demo(){
+        let mainHead = document.getElementsByTagName('h1');
+        console.log(mainHead);
+
+        let p1 = document.getElementById('para1');
+        console.log(p1);
+        p1.style.color="red"
+        p1.textContent="Javascript Dom Lecture"
+
+        let p2 = document.querySelector("#para1");
+        console.log(p2);
+
+        let listArray = document.getElementsByClassName('list-item');
+        console.log(listArray);
+        
+        
+        }
+        
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="calc()">Calc</button>
+    <script>
+        let flag=123;
+        console.log(typeof(flag));
+        flag = String(flag)
+         console.log(typeof(flag));
+
+        let str1="123";
+        let n= Number(str1);
+        console.log(typeof(n));
+
+        console.log("1"+"2");
+        console.log("1"*"2");
+        console.log("1"/"2");
+        console.log("1"-"2");
+
+        let n1 = Number("abc")//not a number
+        console.log(n1);
+
+
+        console.log(Boolean("0"));
+        
+
+        function calc(){
+            let num1= + prompt("Enter num1");
+          
+             let num2= + prompt("Enter num1");
+             let num3= num1 +num2;
+            console.log("addition = ",num3);
+            
+        }
+        
+        
+         
+        
+    </script>
+</body>
+</html>

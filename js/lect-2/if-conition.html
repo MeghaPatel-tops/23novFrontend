@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="checkEvenOdd()">FindEvenOdd</button>
+    <button onclick="maxFinder()">Max Find</button>
+
+    <script>
+        function checkEvenOdd(){
+            let num = +prompt("Enter num");
+            // if(num%2==0){
+            //     alert("Even")
+            // }
+            // else{
+            //     alert("odd")
+            // }
+            num%2==0 ? alert("Even"):alert("odd")
+            
+        }
+
+        function maxFinder(){
+             let a = +prompt("Enter num");
+             let b = +prompt("Enter num");
+             let c = +prompt("Enter num");
+
+            let max = (a>b ? (a>c ? a:c) :(b>c?b:c)) 
+            alert(max)
+        }
+
+        if(1){
+            console.log("truthly");
+            
+        }
+        else{
+            console.log("falsy");
+            
+        }
+    </script>
+</body>
+</html>
