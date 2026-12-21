@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       .hero-div{
+        
+            height: 600px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        .hero-text{
+            width: 60%;
+            text-align: center;
+        }
+        .light{
+            background-color: white;
+            color:black
+        }
+        .dark{
+            background-color: black;
+            color:white
+        }
+    </style>
+</head>
+<body>
+    <button onclick="changeTheme()">Theme</button>
+    <div class="hero-div light " id="heroS">
+         <div class="hero-text">
+              <h1>Welcome To App</h1>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eum quod non natus officia tempore neque aliquid veniam rerum earum? Laborum provident, sunt delectus quae earum reiciendis laudantium natus doloribus consequatur.</p>
+         </div>
+    </div>
+
+    <script>
+        let theme = 'light';
+        let heros= document.getElementById('heroS')
+        function changeTheme(){
+           // if(theme=='light'){
+                heros.classList.remove(theme=='light'?'light':'dark');
+                heros.classList.add(theme=='light'?'dark':'light')
+                theme= theme == 'light' ? 'dark':'light'
+            //}
+        }
+    </script>
+</body>
+</html>

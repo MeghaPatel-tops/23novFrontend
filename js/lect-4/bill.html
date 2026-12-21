@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset>
+        <legend>Form</legend>
+        <label for="">Username</label>
+        <input type="text" name="" id="txt1">
+        <br><br>
+         <label for="">Email</label>
+        <input type="text" name="" id="txt2">
+        <br><br>
+        <button onclick="genRow()">Click</button>
+    </fieldset>
+
+    <h2>Info</h2>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Name</th>
+                 <th>Email</th>
+            </tr>
+        </thead>
+        <tbody id="userdata"></tbody>
+    </table>
+
+    <script>
+        function genRow(){
+            let uname = document.getElementById('txt1').value;
+            let email = document.getElementById('txt2').value;
+
+            let tr1 = document.createElement('tr');
+            let td1= document.createElement('td');
+            td1.textContent=uname
+            tr1.appendChild(td1)
+            let td2= document.createElement('td');
+            td2.textContent=email
+            tr1.appendChild(td2)
+
+            document.getElementById('userdata').appendChild(tr1)
+
+            console.log(tr1);
+            
+
+        }
+    </script>
+</body>
+</html>

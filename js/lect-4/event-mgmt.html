@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset>
+        <input type="text" name="" id="txt1">
+    </fieldset>
+    <button id="btn1">Click</button>
+
+    <div id="parent">
+        <button id="child">Click ME To bubble Up</button>
+    </div>
+
+    <div>
+        <ul id="menu">
+            <li>List-1</li>
+            <li>List-2</li>
+            <li>List-3</li>
+            <li>List-4</li>
+            <li>List-5</li>
+        </ul>
+    </div>
+
+    <script>
+        document.getElementById('btn1').addEventListener('click',function(){
+            alert("button clicked")
+        })
+
+        document.getElementById('txt1').addEventListener('keyup',function(event){
+            console.log(event.target.value);
+            
+        })
+
+         document.getElementById('parent').addEventListener('click',function(){
+            console.log("parent event");
+            
+        })
+        document.getElementById('child').addEventListener('click',function(event){
+            console.log("child event");
+            event.stopPropagation()
+            
+        })
+
+        // let listArray = document.querySelectorAll('li');
+
+        // for(i=0;i<listArray.length;i++){
+        //     listArray[i].addEventListener('click',function(event){
+        //         console.log(event.target);
+                
+        //     })
+        // }
+
+        document.getElementById('menu').addEventListener('click',function(event){
+        
+            if(event.target.tagName == "LI"){
+                console.log(event.target);   
+            }
+        })
+    </script>
+</body>
+</html>
