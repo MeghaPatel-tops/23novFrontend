@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .hero-div{
+            overflow: hidden;
+            height: 90vh;
+            position: relative;
+        }
+        .hero-div img{
+             position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+            opacity: 0;
+            transition: opacity 1.5s ease-in-out;
+        }
+        #img-1{
+            opacity: 1;
+        }
+        button{
+            padding: 10px;
+            background-color: black;
+            color: white;
+            border: none;
+            position: absolute;
+            z-index: 1;
+        }
+        #btn-right{
+            top: 40%;
+            right:50px;
+        }
+         #btn-left{
+            top: 40%;
+            left:50px;
+        }
+    </style>
+</head>
+<body>
+    <div class="hero-div">
+        <button id="btn-right">>></button>
+         <button id="btn-left"><<</button>
+        <img src="images/img1.jpg" alt="" id="img-1">
+         <img src="images/img2.jpg" alt=""  id="img-2">
+          <img src="images/img3.jpg" alt=""  id="img-3">
+    </div>
+
+    <script>
+        let img1= document.getElementById('img-1');
+        let img2= document.getElementById('img-2');
+        let img3= document.getElementById('img-3');
+
+        // img2.style.display="none"
+        // img3.style.display="none"
+        img2.style.opacity=0;
+         img3.style.opacity=0;
+
+        let count=1;
+        document.getElementById('btn-right').addEventListener('click',function(){
+            let removeImg = `img-${count}`;
+           // document.getElementById(removeImg).style.display="none";
+            document.getElementById(removeImg).style.opacity=0;
+            if(count==3){
+                count=0;
+            }
+            count++;
+            let showImg=`img-${count}`
+            //document.getElementById(showImg).style.display="block";
+            document.getElementById(showImg).style.opacity=1;
+            //document.getElementById(showImg).style.transition="opacity 5s";
+
+        })
+
+        document.getElementById('btn-left').addEventListener('click',function(){
+             let removeImg = `img-${count}`;
+             //document.getElementById(removeImg).style.display="none";
+              document.getElementById(removeImg).style.opacity=0;
+             if(count==1){
+                count=4
+             }
+
+             count--;
+              let showImg=`img-${count}`
+           // document.getElementById(showImg).style.display="block";
+            document.getElementById(showImg).style.opacity=1;
+        })
+
+    </script>
+</body>
+</html>
