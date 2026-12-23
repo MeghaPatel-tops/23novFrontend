@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let fruits=['apple','banana','kiwi'];
+        console.log(fruits);
+
+        console.log(fruits.length);
+        console.log(fruits[0]);
+        console.log(fruits[fruits.length-1])
+        console.log(fruits.at(0));
+        console.log(fruits.at(-1));
+
+        //push =>add element at last
+        fruits.push("Mango")
+        console.log(fruits);
+
+        //pop remove element from last index
+        fruits.pop()
+          console.log(fruits);
+
+        //add element from start
+        fruits.unshift("watermallon")
+          console.log(fruits);
+          
+        //remove element form start
+        fruits.shift()
+          console.log(fruits);  
+
+          let f1 = fruits;
+          f1.push('chiku')
+
+            console.log(fruits);
+
+         //splice delete
+         fruits.splice(2,1);
+           console.log(fruits);
+          
+         //add element in between
+         fruits.splice(2,0,"berry")
+           console.log(fruits);
+           
+         //update element inbetween
+         fruits.splice(2,1,"cranberry")  
+           console.log(fruits);
+
+
+        
+        
+        
+        
+        
+        
+    </script>
+</body>
+</html>
