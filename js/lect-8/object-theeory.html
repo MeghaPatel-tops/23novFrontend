@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        let user={
+            name:"John",
+            email:"john@test.com"
+        }
+        console.log(user);
+        
+
+        let product = new Object;
+        product.pname="laptop";
+        product.price=21111
+        console.log(product);
+
+        user['address']="101 main street surat"
+        console.log(user);
+
+        delete user.address;
+        console.log(user.name);
+
+        function MakeBook(bname,btype){
+            return{
+                bookName:bname,
+                bookType:btype
+            }
+        }
+
+        let b1 = MakeBook("mother by maxim",'novel');
+        console.log(b1);
+
+    console.log("bookName fff" in b1);
+
+    for(key in b1){
+        console.log(`${key} = ${b1[key]}`);    
+    }
+    
+        
+
+        
+        
+    </script>
+</body>
+</html>

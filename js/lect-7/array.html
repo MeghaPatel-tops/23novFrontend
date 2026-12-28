@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        let fruits = ['apple','banana','kiwi','mango','graps','apple'];
+
+        for(key in fruits){
+            console.log(key);
+            
+            console.log(fruits[key]);
+            
+        }
+        for(key of fruits){
+            console.log(key);
+            
+        }
+
+        let newFruits = fruits.slice(3,5)
+        console.log(newFruits);
+
+        fruits.concat(['chiku','cherry'])
+        console.log(fruits.concat(['chiku','cherry']));
+
+        fruits.forEach((item,index)=>{
+            console.log(`Index=${index} fruitname=${item.toUpperCase()}`);
+            
+        })
+
+        let findArray = fruits.find((item,index)=>{
+            if(item=="apple"){
+                return item
+            }
+        })
+        console.log(findArray);
+
+        let filterArray = fruits.filter((item,index)=>{
+            if(item=="apple"){
+                return item
+            }
+        })
+        console.log(filterArray);
+
+        let salary = [12000,34000,45000,7000];
+        //tranform array=>map
+        let newSalary = salary.map((item)=>{
+            item= item + (item*0.1)
+            return item
+        })
+        console.log(newSalary);
+
+        let total = newSalary.reduce((sum,item)=>{
+            sum=sum+item
+            return sum
+        },0)
+        console.log(total);
+        
+        
+        
+        
+        
+    </script>
+</body>
+</html>
