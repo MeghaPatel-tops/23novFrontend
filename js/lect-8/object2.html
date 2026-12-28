@@ -14,10 +14,73 @@
 
         let u2=user;//value copy 
 
-        u2.address="101 main street surat";
+        u2.address={street:"101 main street",pincode:399909};
         console.log(user);
 
         console.log(u2===user);
+
+        let u3={};
+        for(key in user){
+            u3[key]=user[key]
+        }
+        console.log(u3);
+
+        let u4={};
+
+        Object.assign(u4,user);
+        console.log(u4);
+        
+
+        console.log(u4===user);
+
+
+        user.printUser = function(){
+            console.log("username=",this.name);
+            
+        }
+        
+          user.printUser1 = ()=>{
+            console.log("username=",this.name);
+            
+        }
+
+
+
+        user.printUser()
+        user.printUser1()
+
+
+        function Product(pname,price,qty){
+            this.pname=pname;
+            this.price=price
+            this.qty=qty
+
+            this.printProduct=function(){
+                console.log(`
+                ProductName:${this.pname}
+                Price:${this.price}
+                Qty:${this.qty}
+                `);
+                
+            }
+        }
+
+        let p1 = new Product("laptop","210000","2");
+        p1.printProduct();
+
+        let p2= new Product("keybord","1200","5")
+        p2.printProduct()
+
+        console.log(user.address ? user.address.street ?  user.address.street:'innerN?A' :"N/A");
+
+        console.log(user?.address?.street);
+
+        console.log(user && user.address && user.address.street);
+        
+        
+        
+        
+        
         
         
     </script>
