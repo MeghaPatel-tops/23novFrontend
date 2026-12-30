@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        let obj={user:'john'}
+        let myMap = new Map();
+        myMap.set(true,"flag");
+
+        console.log(myMap);
+
+        console.log(myMap.get(true));
+
+        let mySet = new Set()
+
+        mySet.add("here");
+        mySet.add("there");
+        mySet.add("here");
+        console.log(mySet);
+
+        let UserMap = new WeakMap();
+        UserMap.set(obj,"here1");
+        console.log(UserMap);
+        
+
+        
+        
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #fullname{
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+    <fieldset>
+        <label for="">Enter Your Name</label>
+        <input type="text" name="" id="fullname" placeholder="firstname middlename surname" width="50%">
+        <button id="btn">Submit</button>
+    </fieldset>
+
+    <script>
+        document.getElementById('btn').addEventListener('click',function(){
+            let fName = document.getElementById('fullname').value;
+            fName = fName.trim();
+            const nameArray = fName.split(" ");
+            console.log(nameArray);
+            //desstruing
+            const [fname,mname,sname]=nameArray;
+            console.log(fname);
+            
+                       
+        })
+         let user={
+            name:"john",
+            email:"john@test.com",
+            address:"101 main street surat"
+        }
+
+        const {name,email,address}=user;
+        console.log(name);
+        
+
+    </script>
+</body>
+</html>
